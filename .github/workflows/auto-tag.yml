@@ -7,7 +7,7 @@ on:
 
 jobs:
   auto-tag:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     permissions:
       contents: write
       packages: write
